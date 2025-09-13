@@ -1,0 +1,14 @@
+2025/06/08-21:10:34.341 3faba Recovering log #116
+2025/06/08-21:10:34.342 3faba Level-0 table #118: started
+2025/06/08-21:10:34.343 3faba Level-0 table #118: 124 bytes OK
+2025/06/08-21:10:34.346 3faba Delete type=3 #114
+2025/06/08-21:10:34.346 3faba Delete type=0 #116
+2025/06/08-21:10:34.347 3faab Compacting 4@0 + 1@1 files
+2025/06/08-21:10:34.350 3faab Generated table #120@0: 15 keys, 260 bytes
+2025/06/08-21:10:34.351 3faab Compacted 4@0 + 1@1 files => 260 bytes
+2025/06/08-21:10:34.361 3faab compacted to: files[ 0 1 0 0 0 0 0 ]
+2025/06/08-21:10:34.361 3faab Delete type=2 #109
+2025/06/08-21:10:34.361 3faab Delete type=2 #118
+2025/06/08-21:10:34.361 3faab Delete type=2 #107
+2025/06/08-21:10:34.361 3faab Delete type=2 #112
+2025/06/08-21:10:34.361 3faab Delete type=2 #115
